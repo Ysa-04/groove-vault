@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "groove-vault-project",
+    "slug": "groove-vault-project",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "groovevaultproject",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Groove Vault gebruikt je camera om de barcode van een cd of lp te scannen."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Groove Vault gebruikt je foto's om een profielfoto of een foto bij een review te kiezen.",
+          "cameraPermission": "Groove Vault gebruikt je camera om een profielfoto of een foto bij een review te maken."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
